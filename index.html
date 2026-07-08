@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🛍️ KWABS Shop</h1>
+    <p>Welcome to our online store!</p>
+</header>
+
+<nav class="navbar">
+
+    <div class="nav-left">
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="nav-right">
+        <a href="#" id="cart">🛒 Cart (<span id="cart-count">0</span>)</a>
+    </div>
+
+</nav>
+
+<section class="products">
+
+    <div class="card">
+        <img src="images/shoe.jpg" alt="Running Shoes">
+        <h2>Running Shoes</h2>
+        <p class="price">$59.99</p>
+        <button onclick="addToCart('Running Shoes')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="images/smartwatch.png" alt="Smart Watch">
+        <h2>Smart Watch</h2>
+        <p class="price">$99.99</p>
+        <button onclick="addToCart('Smart Watch')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="images/headphone.png" alt="Headphones">
+        <h2>Wireless Headphones</h2>
+        <p class="price">$79.99</p>
+        <button onclick="addToCart('Wireless Headphones')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="images/backpack.png" alt="Backpack">
+        <h2>Travel Backpack</h2>
+        <p class="price">$49.99</p>
+        <button onclick="addToCart('Travel Backpack')">Add to Cart</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Simple Shop</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
